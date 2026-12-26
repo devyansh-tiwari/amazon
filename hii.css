@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navigationbar{
+    height: 60px;
+    background-color:#131921 ;
+    color: white;
+    display: flex;
+    align-items:center ;
+    justify-content: space-evenly;
+    padding:0 10px;
+    gap:10px;
+}
+.border{
+    border: 1.5px solid transparent;
+    padding: 6px 8px;
+    border-radius: 2px;
+    cursor:pointer;
+    transition: BORDER 0.2SEC ease;
+
+
+}.border:hover{
+    border:1.5px solid white;
+}
+.logotext{
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+    background-image: url("amazon.webp");
+}.logotext span{
+    color:#febd69 ;
+    font-size: 0.9rem;
+}
+.small-text{
+    font-size: 0.72rem;
+    color:#cccccc;
+}
+.Boldtext{
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+.navsearch{
+    display:flex;
+    flex:1;
+    max-width: 650  px;
+    height:40px;
+    border-radius: 6px;
+    overflow:visible;
+}
+.searchselect{
+    background-color: #e6e6e6;
+    width: 55px;
+    border:none;
+    padding-left: 6px;
+    font-size: 0.8rem;
+}
+.searchinput{
+    flex:1;
+    border: none;
+    padding: 0 12px;
+    font-size: 0.95rem;
+    outline:none
+}.searchbutton{
+    width:70px;
+    background-color: #febd69;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.searchbutton:hover{
+    background-color: #F3A847;
+}
+.subnav{
+    height:40px;
+    background-color: #222f3d;
+    color: white;
+    align-items: center;
+    padding: 0 12px;
+    gap: 12px;
+    display: flex;
+
+}.sublinks{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+    
+}#ece,
+#phone,
+#deal,
+#cs,
+#fashion,
+#prime{
+    transition: transform 0.3s ease-out;
+    transition: background-color 0.3s ease;
+}
+#ece:hover,
+#phone:hover,
+#deal:hover,
+#cs:hover,
+#fashion:hover,
+#prime:hover{
+    transform: scale(1.03);
+    background-color: #131921;
+}
+.sublinks a{
+    color:white;
+    text-decoration: none;
+    font-size: 0.85rem;
+}.hero-section {
+  height: 320px;
+  background: linear-gradient(135deg, #232f3e 0%, #37475a 55%, #febd69 160%);
+  display:flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 20px;
+  background-position: center;
+  background-size: contain;
+}.hero-msg {
+  background-color: white;
+  color: #0f1111;
+  width:92%;
+  max-width: 1100px;
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  border-radius: 8  px;
+}.shopsection{
+    background-color: #e2e7e6;
+    padding:20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    gap:20px;
+}.box{
+    background-color: white;
+    width: 23%;
+    min-width:240px ;
+    padding:20px;
+    border-radius: 4px;
+    display:flex;
+    flex-direction: column;
+    gap:12px;
+}
+.box a{
+    text-decoration: none;
+    color:darkslategrey ;
+}
+.box h2{
+    font-size: 1.2rem;
+    color: #0f1111;
+
+}
+.box-img{
+    height: 220px;
+    border-radius: 4px;
+    background-size: cover;
+    background-position: center;
+}.box-img{
+    transition: transform 0.2s ease-out;
+}
+.img-1 { background-image: url("electronics.webp"); }
+.img-2 { background-image: url("fashion.webp"); }
+.img-3 { background-image: url("kitchen.webp"); }
+.img-4 { background-image : url("gaming.webp"); }
+.box-img:hover{
+    transform: scale(1.03);
+
+}.hero-section{
+    background-image: url("background.webp"
+    );
+}
