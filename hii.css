@@ -19,7 +19,7 @@
     padding: 6px 8px;
     border-radius: 2px;
     cursor:pointer;
-    transition: BORDER 0.2SEC ease;
+    transition: BORDER 0.2SS ease;
 
 
 }.border:hover{
@@ -45,7 +45,7 @@
 .navsearch{
     display:flex;
     flex:1;
-    max-width: 650  px;
+    max-width: 650px;
     height:40px;
     border-radius: 6px;
     overflow:visible;
@@ -127,7 +127,7 @@
   padding: 10px 16px;
   text-align: center;
   font-size: 0.9rem;
-  border-radius: 8  px;
+  border-radius: 8px;
 }.shopsection{
     background-color: #e2e7e6;
     padding:20px;
@@ -173,3 +173,97 @@
     background-image: url("background.webp"
     );
 }
+.img-5 { background-image: url("mobile.webp"); }
+.img-6 { background-image: url("gym.webp"); }
+.img-7 { background-image: url("books.webp"); }
+.img-8 { background-image: url("decor.webp"); }
+.foot-panel1{
+    text-align: center;
+    background-color: #37475a;
+    height: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.foot-panel1 a{
+    color: #eadede;
+   font-size: 0.85rem;
+   text-decoration: none;
+}.foot-panel2{
+    background-color:#222f3d;
+    justify-content: space-evenly;
+    display: flex;
+    flex-wrap: wrap;
+    padding:36px 20px;
+    gap:24px;
+
+}.foot-panel2 a {
+  color: #dddddd;
+  text-decoration: none;
+  font-size: 0.85rem;
+}.foot-panel2 p {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.foot-panel2 a:hover {
+  text-decoration: underline;
+}
+.foot-panel3{
+    background-color:#222f3d ;
+    text-align: center;
+    border-color: #e2e7e6;
+    color:#e2e7e6;
+    height:60px;
+    padding:25px 0px 20px 0px;
+    border-top: 1px solid #e6e6e6 ;
+    margin-top: 4px white;
+
+    
+
+
+}.foot-panel3 span{
+    color:#F3A847
+}
+.foot-logo{
+    border-top: #e2e7e6;
+}.foot-panel2 ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}.foot-panel4 {
+  background-color: #131921;
+  color: #dddddd;
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 0.78rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  
+}
+
+.foot-pages {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.foot-pages a {
+  color: #dddddd;
+  text-decoration: none;
+}
+
+.foot-pages a:hover {
+  text-decoration: underline;
+}.foot-panel4 .logo-box {
+  border: 1px solid #848688;
+  border-radius: 3px;
+  padding: 6px 14px;
+  display: inline-flex;
+  align-items: center;
+}
+
